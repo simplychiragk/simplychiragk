@@ -1,20 +1,32 @@
-# 💫 About Me:
+# 🚀 Hey, I'm Chirag!
+
+
+💻 Learning through projects, notes, and active practice.  
+🌱 Exploring how to grow as a student, developer, and person.  
+
+---
+
+## 📦 Featured Projects
+
+*   **[agmcp](https://github.com/simplychiragk/agmcp)** - A zero-dependency, cross-compiled Go CLI manager for Model Context Protocol (MCP) server configurations.
+*   **[gitly](https://github.com/simplychiragk/gitly)** - A lightweight, streamlined development utility designed to enhance terminal-based workflows.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false" height="150" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="150" />
+</p>
+
+![](https://streak-stats.demolab.com/?user=simplychiragk&theme=dark&hide_border=false)
+
+---
+
+## 🌐 Connect & Support
 
 
 
-## 🌐 Socials:
+☕ *If you find my tools helpful, feel free to support my work:*  
 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=simplychiragk&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-
-  ## 💰 You can help me by Donating
-
-
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
