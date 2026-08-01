@@ -17,8 +17,8 @@ i build dev tools + study how online communities tick.
 ## 📊 stats
 
 <p align="left">
-  <img src="https://github-readme-stats.shion.dev/api?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false" height="150" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simplychiragk&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="150" />
 </p>
 
 ---
