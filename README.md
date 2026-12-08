@@ -33,6 +33,6 @@ rust · typescript · react · tailwind · python · go · fastapi · tauri
 
 ## ✉️ hmu
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:[redacted])
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:)
 
 *if my tools help u, consider starring em. that's the whole tip jar.*
